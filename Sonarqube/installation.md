@@ -8,7 +8,7 @@ sudo apt install unzip wget curl -y
 ```
 **✅ STEP 2 – Install Java (MANDATORY)**
 
-SonarQube  requires Java 17
+SonarQube  requires Java 
 ```bash
 apt-get install default-jdk -y
 java --version
@@ -63,7 +63,7 @@ Now Download
 cd /opt
 sudo wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-26.12.0.136340.zip
 sudo unzip sonarqube-26.12.0.136340.zip
-sudo mv sonarqube-26.12.0.136340.zip sonarqube
+sudo mv sonarqube-26.12.0.136340 sonarqube
 ```
 
 **✅ STEP 6 – Create sonar user & fix ownership**
