@@ -6,11 +6,11 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install unzip wget curl -y
 
 ```
-**✅ STEP 2 – Install Java 17 (MANDATORY)**
+**✅ STEP 2 – Install Java (MANDATORY)**
 
-SonarQube 9.9 requires Java 17
+SonarQube  requires Java 17
 ```bash
-apt-get install openjdk-17-jdk -y
+apt-get install default-jdk -y
 java --version
 ```
 
@@ -61,9 +61,9 @@ x86_64
 Now Download
 ```bash
 cd /opt
-sudo wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-9.9.8.100196.zip
-sudo unzip sonarqube-9.9.8.100196.zip
-sudo mv sonarqube-9.9.8.100196 sonarqube
+sudo wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-26.12.0.136340.zip
+sudo unzip sonarqube-26.12.0.136340.zip
+sudo mv sonarqube-26.12.0.136340.zip sonarqube
 ```
 
 **✅ STEP 6 – Create sonar user & fix ownership**
